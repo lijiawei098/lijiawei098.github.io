@@ -118,7 +118,7 @@ P(M_N\le x)=\prod_{i=1}^{N}P(X_i\le x)
 该定理连接了超阈值建模与广义帕累托分布。
 
 [^probt]: 译者注：概率论（Probability Theory）。
-[^jcm]: 译者注：詹姆斯·克拉克·麦克斯韦（James Clerk Maxwell, 1831-1879），英国著名物理学家，经典电磁理论创始人。他提出麦克斯韦方程组，成功统一电、磁与光学，预言电磁波存在，奠定无线电通信基础。此外，他建立统计力学理论，开拓气体分子运动规律研究，推动了现代物理学发展。
+[^jcm]: 译者注：詹姆斯·克拉克·麦克斯韦（James Clerk Maxwell, 1831-1879），英国著名物理学家，经典电磁理论创始人。他提出麦克斯韦方程组，成功统一电、磁与光学，预言电磁波存在，奠定无线电通信基础。此外，他建立统计力学理论，开拓气体分子运动规律研究，推动了现代物理学发展。 此语见麦克斯韦 1850 年致刘易斯·坎贝尔（Lewis Campbell）的信，载 Campbell 与 Garnett 编著的 *The Life of James Clerk Maxwell*（Macmillan, 1882），[第 143 页](https://www.gutenberg.org/cache/epub/79044/pg79044-images.html#:~:text=Therefore%20the%20true%20Logic%20for%20this%20world)。
 [^rg]: 译者注：轮盘赌（roulette games）是一种源自法国的经典赌场游戏。赌局中设有一个带编号的小球和旋转的轮盘，玩家通过预测小球停留的位置或数字进行下注。轮盘上通常标记数字0至36（欧洲版）或额外增加一个“00”（美洲版）。玩家可选择投注单一数字、颜色（红或黑）、单双数或特定数字组合。投注完成后，庄家旋转轮盘并抛入小球，最后依据小球停留位置决定输赢，赔率则根据投注难度不同而变化。
 [^wcep]: 译者注：美国加利福尼亚州地震概率工作小组（Working group on California earthquake probabilities）。
 [^gr]: 译者注：古登堡-里科特定律（Gutenberg-Richter law）。
