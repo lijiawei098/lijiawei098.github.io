@@ -2,6 +2,12 @@
 
 ***
 
+#### 预印本｜Preprints
+
+- Lou, X., Li, S., Zhan, Y., Zhou, B., <strong>Li, J.</strong>, Liu, X., Li, L., Yan, C., Su, S., Zeng, J. (2026). Differential Seismogenic Models of Moderate-to-Strong Earthquakes in the Southwestern South China Block: Evidence from Deep Electrical Structure Imaging of Three Typical Earthquakes in Guangxi. <a href="http://arxiv.org/abs/2612.20792" target="_blank">[Preprint]</a>
+
+---
+
 #### 审稿中｜Under review
 
 - <strong>Li, J.</strong><sup>#</sup>, Sornette, D.<sup>#</sup> (2026). Haicheng and Tangshan earthquakes as potential dragon-kings. Science China Earth Sciences (minor revision) or <a href="https://doi.org/10.48550/arXiv.2504.21310" target="_blank">[Preprint]</a> <a href="https://github.com/lijiawei098/SeisDK_v1" target="_blank">[Code]</a>
