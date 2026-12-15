@@ -1,3 +1,7 @@
+- <strong>November 23, 2026</strong> — We launched the <strong>Entropy</strong> special issue <strong>“Statistical Seismology: Complexity, Information, and Earthquake Forecasting”</strong>. The guest editors are Jiawei Li, Yongwen Zhang, Ying Zhang, Yan Zhang, and Chengxiang Zhan. The submission deadline is <strong>30 September 2027</strong>. <a href="https://www.mdpi.com/journal/entropy/special_issues/o1c2043113" target="_blank" rel="noopener">[Link]</a> <a href="/contents/News/2026_Entropy.pdf" target="_blank" rel="noopener">[Flyer]</a>
+
+- <strong>November 6–8, 2026</strong> — I attended the <strong>International Symposium on Deep Earth Exploration and TopoAsia</strong> (<strong lang="zh-CN">地球深部探测与亚洲四维地形国际研讨会</strong>) in Beijing, China, where I gave a talk titled <strong>“AoyuX: A 25-year pseudoprospective earthquake forecasting experiment in China”</strong>. <a href="https://deeptopo.hyterp.cn/website/2981/pc-index.html" target="_blank" rel="noopener">[Link]</a> <a href="/contents/Slides/2026-AoyuX_SRL.pdf" target="_blank" rel="noopener">[Slides]</a>
+
 - <strong>October 23–25, 2026</strong>, I attended the <strong>“中国物理学会2026秋季学术会议”</strong> in Changsha, Hunan, China, where I delivered an invited talk titled <strong>“大地震是否特殊？地震统计物理中的‘龙王’现象”</strong> in <strong>“N分会场:统计物理与复杂系统”</strong>, under <strong>“专题六:地球复杂性科学”</strong>. <a href="https://my.31huiyi.com/site/?pageId=019bfe42-1bba-723f-8500-160f00c918a1" target="_blank">[Link]</a>
 
 - <strong>September 30, 2026</strong>, the <strong>“团体标准《安全应急管理代理式人工智能建设规范》（T/SZDEIA 2—2026）”</strong>, which I contributed to drafting, came into effect. The standard was officially issued by <strong>“深圳市数字经济产业促进会”</strong> on September 14, 2026. <a href="https://mp.weixin.qq.com/s/GBsAWeTr2xuAkV3c7eacPA" target="_blank">[Link]</a> <a href="/contents/Papers/2026_T_SZDEIA_2.pdf" target="_blank">[PDF]</a>
@@ -19,15 +23,3 @@
 - <strong>July 18, 2026</strong>, our paper titled <strong>“Design and implementation of a ∼25‐yr pseudoprospective earthquake forecasting experiment in China (AoyuX)”</strong> (by Jiawei Li, Qingyuan Zhang, and Didier Sornette) was accepted by <strong>Seismological Research Letters</strong>. <a href="https://doi.org/10.48550/arXiv.2510.14407" target="_blank">[Preprint]</a>
 
 - <strong>June 30, 2026</strong>, I served as a review panel member for Davide Zaccagnino’s Midterm Postdoctoral Presentation.
-
-- <strong>June 8–12, 2026</strong>, Prof. Jiancang Zhuang was invited to visit <strong>RisksX</strong>.
-
-- <strong>June 8, 2026</strong>, our paper titled <strong>“Unifying the Gutenberg-Richter law with probabilistic catalog completeness”</strong> (by Jiawei Li, Xinyi Wang, and Didier Sornette) was published by <strong>Seismological Research Letters</strong>. <a href="https://pubs.geoscienceworld.org/ssa/srl/article/doi/10.1785/0220250289/731658/Unifying-the-Gutenberg-Richter-Law-with" target="_blank">[Link]</a> <a href="/contents/Papers/2026_SRL_GRReLU_MS.pdf" target="_blank">[PDF]</a> <a href="/contents/Papers/2026_SRL_GRReLU_SI.pdf" target="_blank">[SI]</a> <a href="https://github.com/lijiawei098/GR-gReLU" target="_blank">[Code]</a>
-
-- <strong>May 27, 2026</strong>, I served as a review panel member for Villiyanallur Raja Saiprasad’s Postdoctoral Opening Assessment Presentation.
-
-- <strong>May 12, 2026</strong>, I visited Prof. Shunping Pei at Yunnan University.
-
-- <strong>May 10, 2026</strong>, invited by Associate Prof. Yongwen Zhang at Kunming University of Science and Technology, Associate Prof. Ying Zhang (USTB) and I delivered two talks titled <strong>“再访古登堡-里克特定律”</strong> and <strong>“AI与地震物理融合：引领地震预测新范式”</strong>, respectively. <a href="/contents/News/KIT_lijw.jpg" target="_blank">[Poster]</a> <a href="/contents/News/KIT_zhangy.jpg" target="_blank">[Poster]</a>
-
-- <strong>April 9, 2026</strong>, our paper titled <strong>“Unifying the Gutenberg-Richter law with probabilistic catalog completeness”</strong> (by Jiawei Li, Xinyi Wang, and Didier Sornette) was accepted by <strong>Seismological Research Letters</strong>. <a href="http://arxiv.org/abs/2506.16849" target="_blank">[Preprint]</a> <a href="https://github.com/lijiawei098/GR-gReLU" target="_blank">[Code]</a>
